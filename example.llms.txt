@@ -1,0 +1,21 @@
+# Example Project
+
+> A small, well-formed llms.txt that the linter reports as clean. Use it as a
+> template when writing your own.
+
+This project demonstrates the structure described at https://llmstxt.org so
+language models can locate the most useful documentation quickly.
+
+## Docs
+
+- [Getting started](https://example.com/docs/start): install and first run
+- [Configuration](https://example.com/docs/config): every setting explained
+- [API reference](https://example.com/docs/api)
+
+## Examples
+
+- [Tutorial](https://example.com/examples/tutorial): end-to-end walkthrough
+
+## Optional
+
+- [Changelog](https://example.com/changelog): release history
